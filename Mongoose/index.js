@@ -10,12 +10,16 @@ async function main() {
     console.log("Database Connected Successfully!");
 
     // await deleteCollection();
+
     // await createEmployee();
-    // await empFinder('6b10640a3582509e433aa816');  
-    // await handlerUpdate('6b10640a3582509e433aa816',"bikas")
+
     // await empFinder('6b10640a3582509e433aa816');  
 
-    await handlerDeleteOne();
+    // await handlerUpdate('6b10640a3582509e433aa816',"bikas")
+    
+    // await empFinder('6b10640a3582509e433aa816');  
+
+    // await handlerDeleteOne();
 
     await mongoose.disconnect();
 }
